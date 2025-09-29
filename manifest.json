@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "QuickInput Date",
+  "version": "1.0.0",
+  "description": "コンテキストメニューから日付を簡単に入力できる拡張機能",
+  "permissions": [
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
